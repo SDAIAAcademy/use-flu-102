@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="أربع نقاط مقاسة من 8% إلى 26%، وخط مستقيم يمتد حتى 104% في 2039">
+<title>أربع نقاط مقاسة من 8% إلى 26%، وخط مستقيم يمتد حتى 104% في 2039</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">خط الاتجاه لا يعرف أن 100% سقف</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">% من الأسر المشاركة في الفرز من المصدر</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="371.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">0%</text>
+<line x1="64.0" y1="313.6" x2="736.0" y2="313.6" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="318.6" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">20%</text>
+<line x1="64.0" y1="261.3" x2="736.0" y2="261.3" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="266.3" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">40%</text>
+<line x1="64.0" y1="208.9" x2="736.0" y2="208.9" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="213.9" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">60%</text>
+<line x1="64.0" y1="156.5" x2="736.0" y2="156.5" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="161.5" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">80%</text>
+<line x1="64.0" y1="104.2" x2="736.0" y2="104.2" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="109.2" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">100%</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#7c8798" stroke-width="1.2"/>
+<polyline points="76.1,345.1 116.6,329.3 157.1,313.6 197.6,297.9" fill="none" fill-opacity="1.0" stroke="#14213d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="76.1" cy="345.1" r="3.2" fill="#14213d" fill-opacity="1.0" stroke="none"/>
+<circle cx="116.6" cy="329.3" r="3.2" fill="#14213d" fill-opacity="1.0" stroke="none"/>
+<circle cx="157.1" cy="313.6" r="3.2" fill="#14213d" fill-opacity="1.0" stroke="none"/>
+<circle cx="197.6" cy="297.9" r="3.2" fill="#14213d" fill-opacity="1.0" stroke="none"/>
+<polyline points="76.1,345.1 116.6,329.3 157.1,313.6 197.6,297.9 238.1,282.2 278.6,266.5 319.0,250.8 359.5,235.1 400.0,219.4 440.5,203.7 481.0,188.0 521.4,172.3 561.9,156.5 602.4,140.8 642.9,125.1 683.4,109.4 723.9,93.7" fill="none" fill-opacity="1.0" stroke="#d9482b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="76.1" cy="345.1" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="116.6" cy="329.3" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="157.1" cy="313.6" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="197.6" cy="297.9" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="238.1" cy="282.2" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="278.6" cy="266.5" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="319.0" cy="250.8" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="359.5" cy="235.1" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="400.0" cy="219.4" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="440.5" cy="203.7" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="481.0" cy="188.0" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="521.4" cy="172.3" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="561.9" cy="156.5" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="602.4" cy="140.8" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="642.9" cy="125.1" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="683.4" cy="109.4" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<circle cx="723.9" cy="93.7" r="3.2" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<line x1="723.9" y1="78.0" x2="723.9" y2="366.0" stroke="#d9482b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="717.9" y="92.0" font-size="12" font-weight="400" fill="#d9482b" text-anchor="start" direction="rtl">2039: 104%</text>
+<text x="76.1" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2023</text>
+<text x="157.1" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2025</text>
+<text x="238.1" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2027</text>
+<text x="319.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2029</text>
+<text x="400.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2031</text>
+<text x="481.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2033</text>
+<text x="561.9" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2035</text>
+<text x="642.9" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2037</text>
+<text x="723.9" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">2039</text>
+<line x1="74.0" y1="68.0" x2="100.0" y2="68.0" stroke="#14213d" stroke-width="3"/>
+<text x="106.0" y="73.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="end" direction="rtl">المقاس</text>
+<line x1="174.0" y1="68.0" x2="200.0" y2="68.0" stroke="#d9482b" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="206.0" y="73.0" font-size="13" font-weight="400" fill="#d9482b" text-anchor="end" direction="rtl">خط الاتجاه</text>
+</svg>

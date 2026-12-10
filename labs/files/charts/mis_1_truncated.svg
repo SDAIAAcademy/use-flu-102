@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="رسم مضلل: أعمدة الالتزام بالمواعيد على محور يبدأ من 94%">
+<title>رسم مضلل: أعمدة الالتزام بالمواعيد على محور يبدأ من 94%</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">الالتزام بمواعيد الجمع يقفز!</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">% من الجولات في موعدها</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="371.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">94.0%</text>
+<line x1="64.0" y1="276.0" x2="736.0" y2="276.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="281.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">94.5%</text>
+<line x1="64.0" y1="186.0" x2="736.0" y2="186.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="191.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">95.0%</text>
+<line x1="64.0" y1="96.0" x2="736.0" y2="96.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="101.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">95.5%</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#7c8798" stroke-width="1.2"/>
+<rect x="95.9" y="348.0" width="104.2" height="18.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="148.0" y="341.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">94.1%</text>
+<rect x="263.9" y="276.0" width="104.2" height="90.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="316.0" y="269.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">94.5%</text>
+<rect x="431.9" y="204.0" width="104.2" height="162.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="484.0" y="197.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">94.9%</text>
+<rect x="599.9" y="114.0" width="104.2" height="252.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="652.0" y="107.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">95.4%</text>
+<text x="148.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الربع الرابع 2025</text>
+<text x="316.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الربع الأول 2026</text>
+<text x="484.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الربع الثاني 2026</text>
+<text x="652.0" y="386.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الربع الثالث 2026</text>
+</svg>

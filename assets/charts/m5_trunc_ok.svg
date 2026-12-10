@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="المحور من الصفر: العمود الأخير أطول من الأول بنحو النصف">
+<title>المحور من الصفر: العمود الأخير أطول من الأول بنحو النصف</title>
+<rect width="560" height="400" fill="#ffffff"/>
+<text x="540.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">معدل إعادة التدوير: من 15% إلى 22% في سنتين</text>
+<text x="540.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">% من النفايات المنزلية، المحور من الصفر</text>
+<text x="540.0" y="386.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="326.0" x2="536.0" y2="326.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="331.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">0%</text>
+<line x1="64.0" y1="276.4" x2="536.0" y2="276.4" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="281.4" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">5%</text>
+<line x1="64.0" y1="226.8" x2="536.0" y2="226.8" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="231.8" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">10%</text>
+<line x1="64.0" y1="177.2" x2="536.0" y2="177.2" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="182.2" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">15%</text>
+<line x1="64.0" y1="127.6" x2="536.0" y2="127.6" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="132.6" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">20%</text>
+<line x1="64.0" y1="78.0" x2="536.0" y2="78.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="83.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">25%</text>
+<line x1="64.0" y1="326.0" x2="536.0" y2="326.0" stroke="#7c8798" stroke-width="1.2"/>
+<rect x="93.9" y="177.2" width="97.5" height="148.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="142.7" y="170.2" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">15.0%</text>
+<rect x="251.2" y="142.5" width="97.5" height="183.5" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="300.0" y="135.5" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">18.5%</text>
+<rect x="408.6" y="107.8" width="97.5" height="218.2" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="457.3" y="100.8" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">22.0%</text>
+<text x="142.7" y="346.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">سبتمبر 2024</text>
+<text x="300.0" y="346.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">سبتمبر 2025</text>
+<text x="457.3" y="346.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">سبتمبر 2026</text>
+</svg>

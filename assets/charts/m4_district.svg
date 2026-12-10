@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="حي الصفا 85% بهامش 11 نقطة من 40 مجيبًا، وحي النخيل 74% بهامش 5 نقاط من 260">
+<title>حي الصفا 85% بهامش 11 نقطة من 40 مجيبًا، وحي النخيل 74% بهامش 5 نقاط من 260</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">هل حي الصفا أرضى من حي النخيل؟</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">% راضٍ أو راضٍ جدًا، مع هامش الخطأ</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="371.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">50%</text>
+<line x1="64.0" y1="308.4" x2="736.0" y2="308.4" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="313.4" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">60%</text>
+<line x1="64.0" y1="250.8" x2="736.0" y2="250.8" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="255.8" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">70%</text>
+<line x1="64.0" y1="193.2" x2="736.0" y2="193.2" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="198.2" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">80%</text>
+<line x1="64.0" y1="135.6" x2="736.0" y2="135.6" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="140.6" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">90%</text>
+<line x1="64.0" y1="78.0" x2="736.0" y2="78.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="83.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">100%</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#7c8798" stroke-width="1.2"/>
+<line x1="288.0" y1="228.3" x2="288.0" y2="100.5" stroke="#14213d" stroke-width="3"/>
+<line x1="276.0" y1="228.3" x2="300.0" y2="228.3" stroke="#14213d" stroke-width="3"/>
+<line x1="276.0" y1="100.5" x2="300.0" y2="100.5" stroke="#14213d" stroke-width="3"/>
+<circle cx="288.0" cy="164.4" r="8.0" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<text x="306.0" y="169.4" font-size="16" font-weight="700" fill="#d9482b" text-anchor="end" direction="rtl">85%</text>
+<text x="306.0" y="105.5" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">96%</text>
+<text x="306.0" y="233.3" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">74%</text>
+<text x="288.0" y="406.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">العينة: 40</text>
+<line x1="512.0" y1="258.3" x2="512.0" y2="197.2" stroke="#14213d" stroke-width="3"/>
+<line x1="500.0" y1="258.3" x2="524.0" y2="258.3" stroke="#14213d" stroke-width="3"/>
+<line x1="500.0" y1="197.2" x2="524.0" y2="197.2" stroke="#14213d" stroke-width="3"/>
+<circle cx="512.0" cy="227.8" r="8.0" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<text x="530.0" y="232.8" font-size="16" font-weight="700" fill="#d9482b" text-anchor="end" direction="rtl">74%</text>
+<text x="530.0" y="202.2" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">79%</text>
+<text x="530.0" y="263.3" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">69%</text>
+<text x="512.0" y="406.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">العينة: 260</text>
+<text x="288.0" y="386.0" font-size="14" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">حي الصفا</text>
+<text x="512.0" y="386.0" font-size="14" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">حي النخيل</text>
+</svg>

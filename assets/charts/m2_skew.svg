@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="توزيع ملتوٍ: أغلب الطلبات تُنفذ خلال أيام قليلة وثمانية تتجاوز 20 يومًا؛ الوسيط 3 والمتوسط 6.7">
+<title>توزيع ملتوٍ: أغلب الطلبات تُنفذ خلال أيام قليلة وثمانية تتجاوز 20 يومًا؛ الوسيط 3 والمتوسط 6.7</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">أيام تنفيذ 80 طلب حاوية جديدة</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">عدد الطلبات لكل مدة</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="354.0" x2="736.0" y2="354.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="359.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">0</text>
+<line x1="64.0" y1="290.1" x2="736.0" y2="290.1" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="295.1" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">5</text>
+<line x1="64.0" y1="226.2" x2="736.0" y2="226.2" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="231.2" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">10</text>
+<line x1="64.0" y1="162.3" x2="736.0" y2="162.3" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="167.3" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">15</text>
+<line x1="64.0" y1="98.4" x2="736.0" y2="98.4" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="103.4" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">20</text>
+<line x1="64.0" y1="354.0" x2="736.0" y2="354.0" stroke="#7c8798" stroke-width="1.2"/>
+<rect x="65.0" y="200.7" width="9.2" height="153.3" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="76.2" y="149.6" width="9.2" height="204.4" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="87.4" y="124.0" width="9.2" height="230.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="98.6" y="149.6" width="9.2" height="204.4" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="109.8" y="264.6" width="9.2" height="89.4" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="121.0" y="315.7" width="9.2" height="38.3" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="322.6" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="356.2" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="423.4" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="457.0" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="513.0" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="557.8" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="636.2" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<rect x="725.8" y="341.2" width="9.2" height="12.8" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="114.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">5</text>
+<text x="170.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">10</text>
+<text x="226.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">15</text>
+<text x="282.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">20</text>
+<text x="338.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">25</text>
+<text x="394.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">30</text>
+<text x="450.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">35</text>
+<text x="506.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">40</text>
+<text x="562.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">45</text>
+<text x="618.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">50</text>
+<text x="674.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">55</text>
+<text x="730.4" y="374.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="ltr">60</text>
+<text x="400.0" y="396.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">أيام التنفيذ</text>
+<line x1="92.0" y1="82.0" x2="92.0" y2="354.0" stroke="#14213d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="724.0" y="100.0" font-size="15" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">الوسيط 3 أيام</text>
+<line x1="133.4" y1="82.0" x2="133.4" y2="354.0" stroke="#d9482b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="724.0" y="124.0" font-size="15" font-weight="700" fill="#d9482b" text-anchor="start" direction="rtl">المتوسط 6.7 يوم</text>
+</svg>

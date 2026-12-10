@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اللوحة ب: البلاغات ورضا السكان</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;background:#f4f6f9;color:#14213d;line-height:1.7}
+header{background:#14213d;color:#fff;padding:18px 22px}header h1{margin:0;font-size:1.35rem}header p{margin:4px 0 0;color:#c9d2e3;font-size:.92rem}
+main{max-width:1080px;margin:0 auto;padding:18px}
+.banner{background:#fff6d6;border:1px solid #e6cf7a;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-bottom:14px}
+.card{background:#fff;border:1px solid #d7dce4;border-radius:10px;padding:16px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:1.1rem}.card img{max-width:100%;height:auto;border:1px solid #e3e7ee;border-radius:6px}
+dl{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:4px 14px;margin:10px 0 0;font-size:.93rem}dt{color:#5b6577}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}.filters label{font-size:.85rem;color:#5b6577;display:flex;flex-direction:column;gap:4px}
+select{font:inherit;padding:6px 10px;border:1px solid #b9c1ce;border-radius:6px;background:#fff;min-width:170px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:#fff;border:1px solid #d7dce4;border-radius:10px;padding:14px}.tile .v{font-size:2rem;font-weight:700;color:#0f8f7f}
+.tile .l{font-size:.9rem}.tile .u{font-size:.8rem;color:#5b6577}
+.row{display:grid;grid-template-columns:110px 1fr 70px;gap:8px;align-items:center;margin:5px 0;font-size:.9rem}
+.bar{height:16px;background:#0f8f7f;border-radius:3px}.val{text-align:left;direction:ltr}
+.state{font-size:.88rem;background:#eef2f7;border-radius:6px;padding:6px 12px;margin-bottom:12px}
+details{background:#fff;border:1px solid #d7dce4;border-radius:10px;padding:10px 16px;margin-bottom:14px}summary{cursor:pointer;font-weight:700}
+footer{font-size:.82rem;color:#5b6577;padding:8px 22px 28px;max-width:1080px;margin:0 auto}
+.ai{border:2px dashed #6b4fa0;background:#f6f2fc}.tag{display:inline-block;background:#6b4fa0;color:#fff;border-radius:999px;padding:1px 12px;font-size:.8rem}
+.s{margin:6px 0}.s b{color:#5b6577;font-weight:400;font-size:.85rem;margin-inline-end:6px}
+</style>
+</head>
+<body>
+<header><h1>اللوحة ب: البلاغات ورضا السكان</h1><p>شركة رونق لإدارة النفايات وإعادة التدوير · مدينة المرفأ</p></header>
+<main>
+<div class="banner">ملف تدريبي لأكاديمية سدايا. شركة رونق جهة افتراضية، وكل أرقامها اصطناعية.</div>
+
+<div class="filters">
+  <label>الفترة<select id="q"><option>الربع الأول 2026</option><option>الربع الثاني 2026</option><option selected>الربع الثالث 2026</option></select></label>
+  <label>الحي<select id="d"><option value="">كل الأحياء</option><option>النخيل</option><option>الميناء</option><option>المروج</option><option>الروابي</option><option>الياسمين</option><option>الخليج</option><option>الربوة</option><option>الشاطئ</option><option>السوق القديم</option><option>القلعة</option><option>البساتين</option><option>الصفا</option></select></label>
+  <label>حالة البلاغ<select id="s"><option value="closed" selected>المغلقة فقط</option><option value="all">كل البلاغات</option></select></label>
+</div>
+<div class="state" id="state"></div>
+<div class="tiles">
+  <div class="tile"><div class="v" id="t1"></div><div class="l">عدد البلاغات</div><div class="u">بلاغ</div></div>
+  <div class="tile"><div class="v" id="t2"></div><div class="l">البلاغات</div><div class="u">لكل 1,000 أسرة</div></div>
+  <div class="tile"><div class="v" id="t3"></div><div class="l">متوسط أيام الإغلاق</div><div class="u">يوم</div></div>
+  <div class="tile"><div class="v">71%</div><div class="l">رضا السكان</div><div class="u">استطلاع يونيو 2026 · ±3 نقاط</div></div>
+</div>
+<section class="card"><h2 id="ct"></h2><div id="chart"></div></section>
+<details><summary>عن هذه اللوحة: المالك والمصدر والتعريفات</summary>
+<dl><dt>المالك</dt><dd>إدارة الأداء والتقارير في رونق. الاستطلاع تملكه مسؤولة مشاركة الأسر.</dd>
+<dt>المصدر</dt><dd>نظام البلاغات؛ والاستطلاع السنوي للسكان.</dd>
+<dt>التحديث</dt><dd>البلاغات: شهريًا في اليوم الخامس، وآخر تحديث 5 أكتوبر 2026 ببيانات حتى 30 سبتمبر 2026. الاستطلاع: مرة في السنة، وآخره يونيو 2026.</dd>
+<dt>متوسط أيام الإغلاق</dt><dd>مع «المغلقة فقط»: من فتح البلاغ إلى إغلاقه، للبلاغات المغلقة. مع «كل البلاغات»: يُحسب للبلاغ المفتوح عمره حتى نهاية الفترة.</dd>
+<dt>رضا السكان</dt><dd>نسبة من أجابوا «راضٍ» أو «راضٍ جدًا» من 1,050 مجيبًا. هامش الخطأ ±3 نقاط. البلاطة لا تتأثر بأي مرشّح.</dd>
+<dt>المرشّحات</dt><dd>تغيّر ما تعرضه اللوحة على شاشتك أنت، ولا تغيّر البيانات ولا ما يراه غيرك.</dd></dl></details>
+
+</main>
+<script>
+const D=[["الربع الأول 2026","النخيل",16800,217,18,787,718],["الربع الأول 2026","الميناء",12400,177,15,627,700],["الربع الأول 2026","المروج",10500,118,7,435,331],["الربع الأول 2026","الروابي",9600,96,7,332,278],["الربع الأول 2026","الياسمين",8900,100,6,323,280],["الربع الأول 2026","الخليج",8800,113,9,383,356],["الربع الأول 2026","الربوة",7700,86,8,281,282],["الربع الأول 2026","الشاطئ",6300,66,4,207,172],["الربع الأول 2026","السوق القديم",5200,127,11,388,516],["الربع الأول 2026","القلعة",4100,66,6,208,225],["الربع الأول 2026","البساتين",3400,36,3,117,131],["الربع الأول 2026","الصفا",2100,25,1,81,38],["الربع الثاني 2026","النخيل",16800,205,14,632,526],["الربع الثاني 2026","الميناء",12400,174,11,623,460],["الربع الثاني 2026","المروج",10500,108,6,376,269],["الربع الثاني 2026","الروابي",9600,93,7,326,328],["الربع الثاني 2026","الياسمين",8900,93,5,320,221],["الربع الثاني 2026","الخليج",8800,106,8,352,341],["الربع الثاني 2026","الربوة",7700,84,6,272,260],["الربع الثاني 2026","الشاطئ",6300,59,6,222,230],["الربع الثاني 2026","السوق القديم",5200,119,9,370,378],["الربع الثاني 2026","القلعة",4100,65,4,240,175],["الربع الثاني 2026","البساتين",3400,34,3,123,138],["الربع الثاني 2026","الصفا",2100,24,1,88,39],["الربع الثالث 2026","النخيل",16800,177,17,595,599],["الربع الثالث 2026","الميناء",12400,155,12,524,477],["الربع الثالث 2026","المروج",10500,95,9,334,313],["الربع الثالث 2026","الروابي",9600,83,6,309,283],["الربع الثالث 2026","الياسمين",8900,81,5,282,239],["الربع الثالث 2026","الخليج",8800,92,9,298,412],["الربع الثالث 2026","الربوة",7700,74,5,254,180],["الربع الثالث 2026","الشاطئ",6300,55,4,187,164],["الربع الثالث 2026","السوق القديم",5200,111,6,357,275],["الربع الثالث 2026","القلعة",4100,58,4,205,155],["الربع الثالث 2026","البساتين",3400,30,3,97,140],["الربع الثالث 2026","الصفا",2100,20,2,69,88]];const $=id=>document.getElementById(id);const f=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+function agg(rows,all){let hh=0,n=0,days=0;for(const r of rows){hh+=r[2];n+=r[3]+(all?r[4]:0);days+=r[5]+(all?r[6]:0);}return {n:n,b:n/hh*1000,a:days/n};}
+function draw(){const q=$('q').value,d=$('d').value,all=$('s').value==='all';const qr=D.filter(r=>r[0]===q);const rows=d?qr.filter(r=>r[1]===d):qr;const a=agg(rows,all);
+ $('t1').textContent=f(a.n,0);$('t2').textContent=f(a.b,1);$('t3').textContent=f(a.a,1);
+ $('state').textContent='المرشّحات المفعّلة: '+q+' · '+(d||'كل الأحياء')+' · '+(all?'كل البلاغات':'المغلقة فقط');
+ $('ct').textContent='البلاغات لكل 1,000 أسرة بحسب الحي · '+q;const per=qr.map(r=>[r[1],agg([r],all).b]);const mx=Math.max(...per.map(p=>p[1]));const box=$('chart');box.textContent='';
+ for(const [n,v] of per){const row=document.createElement('div');row.className='row';const a1=document.createElement('span');a1.textContent=n;
+  const b=document.createElement('div');const bar=document.createElement('div');bar.className='bar';bar.style.width=(v/mx*100)+'%';b.appendChild(bar);
+  const c=document.createElement('span');c.className='val';c.textContent=f(v,1);row.append(a1,b,c);box.appendChild(row);}}
+for(const id of ['q','d','s'])$(id).addEventListener('change',draw);draw();
+</script>
+</body>
+</html>

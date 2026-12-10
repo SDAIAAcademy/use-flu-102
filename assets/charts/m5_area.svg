@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="دائرتان لقيمتين 200 و400: مضاعفة القطر تضخّم المساحة أربع مرات">
+<title>دائرتان لقيمتين 200 و400: مضاعفة القطر تضخّم المساحة أربع مرات</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">القيمة تضاعفت، فكم يكبر الرمز؟</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">200 طن ثم 400 طن</text>
+<circle cx="660.0" cy="250.0" r="38.0" fill="#d9482b" fill-opacity="0.85" stroke="none"/>
+<text x="660.0" y="310.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">200</text>
+<circle cx="470.0" cy="250.0" r="76.0" fill="#d9482b" fill-opacity="0.85" stroke="none"/>
+<text x="470.0" y="348.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">400</text>
+<text x="570.0" y="416.0" font-size="14" font-weight="700" fill="#14213d" text-anchor="middle" direction="rtl">مضلل: القطر تضاعف، فالمساحة أربعة أضعاف</text>
+<circle cx="280.0" cy="250.0" r="38.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<text x="280.0" y="310.0" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">200</text>
+<circle cx="90.0" cy="250.0" r="53.7" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<text x="90.0" y="325.7" font-size="13" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">400</text>
+<text x="190.0" y="416.0" font-size="14" font-weight="700" fill="#14213d" text-anchor="middle" direction="rtl">أمين: المساحة تضاعفت</text>
+</svg>
