@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="الرسم الأمين: البلاغات مقسومة على عدد الأسر">
+<title>الرسم الأمين: البلاغات مقسومة على عدد الأسر</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">البلاغات لكل 1,000 أسرة: السوق القديم في الصدارة</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">الربع الثالث 2026</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="371.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">0</text>
+<line x1="64.0" y1="310.3" x2="736.0" y2="310.3" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="315.3" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">5</text>
+<line x1="64.0" y1="254.7" x2="736.0" y2="254.7" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="259.7" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">10</text>
+<line x1="64.0" y1="199.0" x2="736.0" y2="199.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="204.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">15</text>
+<line x1="64.0" y1="143.4" x2="736.0" y2="143.4" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="148.4" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">20</text>
+<line x1="64.0" y1="87.7" x2="736.0" y2="87.7" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="92.7" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">25</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#7c8798" stroke-width="1.2"/>
+<rect x="74.6" y="115.6" width="34.7" height="250.4" fill="#d9482b" fill-opacity="1.0" rx="2"/>
+<text x="92.0" y="108.6" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">22.5</text>
+<rect x="130.6" y="197.9" width="34.7" height="168.1" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="148.0" y="190.9" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">15.1</text>
+<rect x="186.6" y="215.7" width="34.7" height="150.3" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="204.0" y="208.7" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">13.5</text>
+<rect x="242.6" y="238.0" width="34.7" height="128.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="260.0" y="231.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">11.5</text>
+<rect x="298.6" y="238.0" width="34.7" height="128.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="316.0" y="231.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">11.5</text>
+<rect x="354.6" y="249.1" width="34.7" height="116.9" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="372.0" y="242.1" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">10.5</text>
+<rect x="410.6" y="251.4" width="34.7" height="114.6" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="428.0" y="244.4" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">10.3</text>
+<rect x="466.6" y="255.8" width="34.7" height="110.2" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="484.0" y="248.8" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">9.9</text>
+<rect x="522.6" y="258.0" width="34.7" height="108.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="540.0" y="251.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">9.7</text>
+<rect x="578.6" y="258.0" width="34.7" height="108.0" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="596.0" y="251.0" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">9.7</text>
+<rect x="634.6" y="261.4" width="34.7" height="104.6" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="652.0" y="254.4" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">9.4</text>
+<rect x="690.6" y="262.5" width="34.7" height="103.5" fill="#0f8f7f" fill-opacity="1.0" rx="2"/>
+<text x="708.0" y="255.5" font-size="13" font-weight="700" fill="#14213d" text-anchor="middle" direction="ltr">9.3</text>
+<text x="92.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">السوق القديم</text>
+<text x="148.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">القلعة</text>
+<text x="204.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الميناء</text>
+<text x="260.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">النخيل</text>
+<text x="316.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الخليج</text>
+<text x="372.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الصفا</text>
+<text x="428.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الربوة</text>
+<text x="484.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">المروج</text>
+<text x="540.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">البساتين</text>
+<text x="596.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الياسمين</text>
+<text x="652.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الشاطئ</text>
+<text x="708.0" y="386.0" font-size="11" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">الروابي</text>
+</svg>

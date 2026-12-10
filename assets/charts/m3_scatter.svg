@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="نقاط 12 حيًّا تصعد معًا: معامل الارتباط 0.89">
+<title>نقاط 12 حيًّا تصعد معًا: معامل الارتباط 0.89</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">حاويات أكثر، بلاغات أكثر؟</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">12 حيًّا، الربع الثالث 2026</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="344.0" x2="736.0" y2="344.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="349.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">0</text>
+<line x1="64.0" y1="284.4" x2="736.0" y2="284.4" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="289.4" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">50</text>
+<line x1="64.0" y1="224.8" x2="736.0" y2="224.8" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="229.8" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">100</text>
+<line x1="64.0" y1="165.2" x2="736.0" y2="165.2" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="170.2" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">150</text>
+<line x1="64.0" y1="105.5" x2="736.0" y2="105.5" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="110.5" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">200</text>
+<line x1="64.0" y1="344.0" x2="736.0" y2="344.0" stroke="#7c8798" stroke-width="1.2"/>
+<text x="64.0" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">0</text>
+<text x="192.1" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">250</text>
+<text x="320.3" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">500</text>
+<text x="448.4" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">750</text>
+<text x="576.5" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">1,000</text>
+<text x="704.6" y="364.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="ltr">1,250</text>
+<circle cx="141.4" cy="317.8" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="180.9" cy="304.7" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="209.0" cy="270.1" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="266.4" cy="204.5" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="307.4" cy="273.7" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="333.1" cy="249.8" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="375.1" cy="241.5" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="406.9" cy="223.6" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="441.7" cy="237.9" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="478.6" cy="220.0" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="505.8" cy="144.9" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<circle cx="674.9" cy="112.7" r="7.0" fill="#0f8f7f" fill-opacity="0.85" stroke="none"/>
+<text x="400.0" y="388.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">عدد الحاويات في الحي</text>
+<text x="68.0" y="70.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">عدد البلاغات</text>
+</svg>

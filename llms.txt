@@ -1,0 +1,38 @@
+# قراءة البيانات والرسوم البيانية والادعاءات في العمل
+
+> تقرأ الرقم قبل أن تستخدمه: تسأل عن مصدره وتعريفه ونطاقه، وتعيد حسابه، وتفرّق بين الارتباط والسبب، وتقرأ نطاق التنبؤ، وتكشف الرسم المضلل وأخطاء ملخص كتبه الذكاء الاصطناعي. مقرر من أكاديمية سدايا، الرمز USE-FLU-102، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/use-flu-102/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/use-flu-102/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/use-flu-102/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 14,000 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/use-flu-102/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [الوحدة 1: قبل أن تقرأ الرقم](https://sdaiaacademy.github.io/use-flu-102/slides/module1.md): المصدر والمالك والتاريخ والوحدة والتعريف والمرشّح: ستة أسئلة تسبق أي رقم؛ الجلسات: قبل أن تقرأ الرقم؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module1.html؛ نحو 2,427 من الوحدات النصية
+- [الوحدة 2: الملخصات والمتوسطات](https://sdaiaacademy.github.io/use-flu-102/slides/module2.md): المتوسط والوسيط، والنسبة والنقاط المئوية، والمعدلات لكل ألف؛ الجلسات: الملخصات والمتوسطات؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module2.html؛ نحو 2,003 من الوحدات النصية
+- [الوحدة 3: العلاقات والأسباب](https://sdaiaacademy.github.io/use-flu-102/slides/module3.md): الارتباط ليس سببًا: المتغير المربك، وأثر الانتقاء، والعينة الصغيرة، والنمط الذي ينعكس؛ الجلسات: العلاقات والأسباب؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module3.html؛ نحو 2,183 من الوحدات النصية
+- [الوحدة 4: التنبؤات وعدم اليقين](https://sdaiaacademy.github.io/use-flu-102/slides/module4.md): النطاق وهامش الخطأ وحجم العينة: كم تثق بالرقم؟؛ الجلسات: التنبؤات وعدم اليقين؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module4.html؛ نحو 1,963 من الوحدات النصية
+- [الوحدة 5: العروض الأمينة والمضللة](https://sdaiaacademy.github.io/use-flu-102/slides/module5.md): المحور المقتطع، والمحوران، والنافذة الزمنية، والمقام الغائب؛ الجلسات: العروض الأمينة والمضللة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module5.html؛ نحو 2,226 من الوحدات النصية
+- [الوحدة 6: الادعاءات وملخصات الذكاء الاصطناعي](https://sdaiaacademy.github.io/use-flu-102/slides/module6.md): الحقيقة والرأي والتنبؤ والافتراض، ومطابقة الملخص بالجدول؛ الجلسات: الادعاءات وملخصات الذكاء الاصطناعي؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/slides/module6.html؛ نحو 2,518 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: بطاقات القراءة](https://sdaiaacademy.github.io/use-flu-102/labs/M1_1_reading_cards.md): الوحدة 1، الجلسة 1، 30 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/labs/M1_1_reading_cards.html
+- [المختبر 2.1: أعد حساب العنوان](https://sdaiaacademy.github.io/use-flu-102/labs/M2_1_headline.md): الوحدة 2، الجلسة 1، 30 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/labs/M2_1_headline.html
+- [المختبر 3.1: عيادة الادعاءات](https://sdaiaacademy.github.io/use-flu-102/labs/M3_1_claim_clinic.md): الوحدة 3، الجلسة 1، 30 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/labs/M3_1_claim_clinic.html
+- [المختبر 5.1: أعد رسم أربعة رسوم](https://sdaiaacademy.github.io/use-flu-102/labs/M5_1_redraw.md): الوحدة 5، الجلسة 1، 30 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/labs/M5_1_redraw.html
+- [المختبر 6.1: البحث عن الأخطاء في ملخص وجيز](https://sdaiaacademy.github.io/use-flu-102/labs/M6_1_error_hunt.md): الوحدة 6، الجلسة 1، 30 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-102/labs/M6_1_error_hunt.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/use-flu-102/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 14,000 من الوحدات النصية
+- [context/module1.md](https://sdaiaacademy.github.io/use-flu-102/context/module1.md): الوحدة 1، نحو 2,427 من الوحدات النصية
+- [context/module2.md](https://sdaiaacademy.github.io/use-flu-102/context/module2.md): الوحدة 2، نحو 2,003 من الوحدات النصية
+- [context/module3.md](https://sdaiaacademy.github.io/use-flu-102/context/module3.md): الوحدة 3، نحو 2,183 من الوحدات النصية
+- [context/module4.md](https://sdaiaacademy.github.io/use-flu-102/context/module4.md): الوحدة 4، نحو 1,963 من الوحدات النصية
+- [context/module5.md](https://sdaiaacademy.github.io/use-flu-102/context/module5.md): الوحدة 5، نحو 2,226 من الوحدات النصية
+- [context/module6.md](https://sdaiaacademy.github.io/use-flu-102/context/module6.md): الوحدة 6، نحو 2,518 من الوحدات النصية

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif" role="img" aria-label="نتيجتا استطلاعين بهامشي خطأ متداخلين: 69% و71%">
+<title>نتيجتا استطلاعين بهامشي خطأ متداخلين: 69% و71%</title>
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="740.0" y="30.0" font-size="20" font-weight="700" fill="#14213d" text-anchor="start" direction="rtl">رضا السكان: 69% ثم 71%</text>
+<text x="740.0" y="54.0" font-size="14" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">% راضٍ أو راضٍ جدًا، مع هامش الخطأ</text>
+<text x="740.0" y="426.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="start" direction="rtl">المصدر: بيانات اصطناعية لشركة رونق (تدريب)</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="371.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">60%</text>
+<line x1="64.0" y1="294.0" x2="736.0" y2="294.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="299.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">65%</text>
+<line x1="64.0" y1="222.0" x2="736.0" y2="222.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="227.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">70%</text>
+<line x1="64.0" y1="150.0" x2="736.0" y2="150.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="155.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">75%</text>
+<line x1="64.0" y1="78.0" x2="736.0" y2="78.0" stroke="#d7dce4" stroke-width="1.0"/>
+<text x="56.0" y="83.0" font-size="13" font-weight="400" fill="#7c8798" text-anchor="end" direction="ltr">80%</text>
+<line x1="64.0" y1="366.0" x2="736.0" y2="366.0" stroke="#7c8798" stroke-width="1.2"/>
+<line x1="288.0" y1="276.7" x2="288.0" y2="196.1" stroke="#14213d" stroke-width="3"/>
+<line x1="276.0" y1="276.7" x2="300.0" y2="276.7" stroke="#14213d" stroke-width="3"/>
+<line x1="276.0" y1="196.1" x2="300.0" y2="196.1" stroke="#14213d" stroke-width="3"/>
+<circle cx="288.0" cy="236.4" r="8.0" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<text x="306.0" y="241.4" font-size="16" font-weight="700" fill="#d9482b" text-anchor="end" direction="rtl">69%</text>
+<text x="306.0" y="201.1" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">72%</text>
+<text x="306.0" y="281.7" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">66%</text>
+<text x="288.0" y="406.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">العينة: 1,020</text>
+<line x1="512.0" y1="246.5" x2="512.0" y2="168.7" stroke="#14213d" stroke-width="3"/>
+<line x1="500.0" y1="246.5" x2="524.0" y2="246.5" stroke="#14213d" stroke-width="3"/>
+<line x1="500.0" y1="168.7" x2="524.0" y2="168.7" stroke="#14213d" stroke-width="3"/>
+<circle cx="512.0" cy="207.6" r="8.0" fill="#d9482b" fill-opacity="1.0" stroke="none"/>
+<text x="530.0" y="212.6" font-size="16" font-weight="700" fill="#d9482b" text-anchor="end" direction="rtl">71%</text>
+<text x="530.0" y="173.7" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">74%</text>
+<text x="530.0" y="251.5" font-size="12" font-weight="400" fill="#7c8798" text-anchor="end" direction="rtl">68%</text>
+<text x="512.0" y="406.0" font-size="12" font-weight="400" fill="#7c8798" text-anchor="middle" direction="rtl">العينة: 1,050</text>
+<text x="288.0" y="386.0" font-size="14" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">استطلاع 2025</text>
+<text x="512.0" y="386.0" font-size="14" font-weight="400" fill="#14213d" text-anchor="middle" direction="rtl">استطلاع 2026</text>
+</svg>
